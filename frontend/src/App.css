@@ -1,0 +1,363 @@
+/* frontend/src/App.css */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+}
+
+.aggregator-dashboard {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: #2c3e50;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+/* Chat Interface Styling */
+.chat-interface {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+  border: 1px solid #e1e8ed;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.chat-interface h2 {
+  margin-top: 0;
+  color: #8e44ad;
+}
+
+.chat-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.chat-input {
+  flex-grow: 1;
+  padding: 12px;
+  border: 1px solid #ccd1d9;
+  border-radius: 4px;
+  font-size: 1em;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.chat-btn {
+  background: #8e44ad;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.chat-btn:disabled {
+  background: #bdc3c7;
+}
+
+.chat-response-card {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fdfefe;
+  border-left: 4px solid #8e44ad;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.ai-matches {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Filter Controls Styling */
+.filter-controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.filter-input, .filter-select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex: 1;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.results-count {
+  font-weight: bold;
+  color: #7f8c8d;
+}
+
+/* Job Card Styling */
+.job-entity-card {
+  background: white;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-left: 5px solid #3498db;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.job-title {
+  margin: 0;
+  color: #2c3e50;
+  transition: color 0.3s ease;
+}
+
+.source-badge {
+  background: #e67e22;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+.corporate-metadata {
+  color: #7f8c8d;
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+.translation-block {
+  background: #f4f6f7;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.job-description {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.job-description-original {
+  margin: 0;
+  color: #95a5a6;
+  font-size: 0.9em;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.tag-required {
+  background: #ecf0f1;
+  color: #34495e;
+  border: 1px solid #bdc3c7;
+}
+
+.tag-acquired {
+  background: #d4efdf;
+  color: #27ae60;
+  border: 1px solid #abebc6;
+}
+
+.educational-pathways {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.course-card {
+  background: #f8f9f9;
+  border: 1px solid #e5e8e8;
+  padding: 15px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.course-title {
+  margin-top: 0;
+}
+
+.course-title a {
+  color: #2980b9;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.course-title a:hover {
+  text-decoration: underline;
+}
+
+.theme-toggle {
+  background: #34495e;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+.course-roi {
+  background: #fcf3cf;
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin: 10px 0;
+  font-size: 0.9em;
+  color: #27ae60;
+  border: 1px solid #d5dbdb;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ============================================================ */
+/* Dark Mode: Full Page Customization targeting the image style */
+/* Background is dark, accents are vibrant cyan/purple          */
+/* ============================================================ */
+
+body.dark-mode {
+  background-color: #1a1e28;
+  background-image: radial-gradient(circle at top left, rgba(58, 28, 113, 0.4), transparent 50%),
+                    radial-gradient(circle at bottom right, rgba(41, 128, 185, 0.4), transparent 50%);
+  color: #e2e8f0;
+}
+
+body.dark-mode .dashboard-header h1 {
+  color: #f1f5f9;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .dashboard-header p {
+  color: #cbd5e1;
+}
+
+body.dark-mode .chat-interface,
+body.dark-mode .filter-controls,
+body.dark-mode .job-entity-card {
+  background: rgba(30, 36, 48, 0.85); /* Slightly transparent to let the gradient breathe */
+  backdrop-filter: blur(10px);
+  border-color: #334155;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+body.dark-mode .job-entity-card {
+  border-left-color: #38bdf8; /* Cyan accent for jobs */
+}
+
+body.dark-mode .chat-interface h2 {
+  color: #c084fc; /* Purple accent */
+}
+
+body.dark-mode .chat-input,
+body.dark-mode .filter-input,
+body.dark-mode .filter-select {
+  background: #0f172a;
+  color: #f8fafc;
+  border-color: #475569;
+}
+
+body.dark-mode .chat-input::placeholder,
+body.dark-mode .filter-input::placeholder {
+  color: #64748b;
+}
+
+body.dark-mode .chat-btn {
+  background: linear-gradient(135deg, #a855f7, #3b82f6);
+  color: white;
+}
+
+body.dark-mode .chat-response-card {
+  background: #1e293b;
+  border-left-color: #a855f7;
+}
+
+body.dark-mode .job-title {
+  color: #f1f5f9;
+}
+
+body.dark-mode .translation-block {
+  background: #0f172a;
+  border: 1px solid #334155;
+}
+
+body.dark-mode .job-description-original {
+  color: #94a3b8;
+}
+
+body.dark-mode .course-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+body.dark-mode .tag-required {
+  background: #334155;
+  color: #cbd5e1;
+  border-color: #475569;
+}
+
+body.dark-mode .tag-acquired {
+  background: rgba(16, 185, 129, 0.15); /* Greenish */
+  color: #34d399;
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+body.dark-mode .course-title a {
+  color: #38bdf8; /* Cyan */
+}
+
+body.dark-mode .course-title a:hover {
+  color: #7dd3fc;
+}
+
+body.dark-mode .course-roi {
+  background: rgba(16, 185, 129, 0.1);
+  color: #4ade80;
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+body.dark-mode .theme-toggle {
+  background: #f59e0b;
+  color: #fff;
+  font-weight: bold;
+}
